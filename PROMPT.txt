@@ -1,0 +1,13 @@
+Read CLAUDE.md first. This folder holds my finished portfolio website. Please test it and put it online with GitHub Pages.
+
+My GitHub repo: PASTE-YOUR-REPO-LINK-HERE
+
+1. If the link above is still a placeholder, ask me for it. Check that git is installed and that I can sign in to GitHub. If I need to sign in, tell me exactly what to do.
+2. Look at what is already in my repo before changing it. Connect this folder to it and keep its history. Never force push. If a file there would be overwritten, show me and ask first.
+3. Run the site locally and test it: no console errors, no broken links or missing files, no sideways scrolling at 360, 768 and 1280 px, readable in light and dark mode, and the road slider and "Balance the earthwork" button work with mouse and keyboard. Fix real bugs only. Do not redesign it or change facts about me.
+4. Confirm that CLAUDE.md, PROMPT.txt and any resume with my phone number are not going to be committed.
+5. Show me a short summary of what you fixed and what will be pushed, then wait for my yes.
+6. After my yes, commit and push to the default branch. Turn on GitHub Pages from that branch, root folder. Use the gh command if it is available, or give me the exact clicks.
+7. Wait for the site to go live, open the live link, check that it loads properly, and give me the link.
+
+I am new to this, so explain each step in one or two plain sentences.

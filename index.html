@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Al-Amin Ahmed | Civil engineering portfolio</title>
+<meta name="description" content="Civil engineering portfolio of Al-Amin Ahmed: Highway 401 capacity study, residential site design, software skills and experience.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Al-Amin Ahmed | Civil engineering portfolio">
+<meta property="og:description" content="Civil engineering portfolio of Al-Amin Ahmed: Highway 401 capacity study, residential site design, software skills and experience.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&amp;display=swap">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js" defer></script>
+</head><body>
+
+<header class="hero">
+<nav aria-label="Main"><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
+<div class="intro"><div class="in"><h1>Al-Amin Ahmed</h1><p>Civil engineering graduate in Ottawa, with project work in road capacity, site grading and construction materials.</p></div></div>
+<svg id="prof" role="img" aria-label="Road profile showing existing ground, the proposed road, and the cut and fill between them"></svg>
+<div class="dig"><div class="in">
+<div><label for="grade">Raise or lower the road</label><input id="grade" type="range" min="-4" max="6" step="0.01" value="3.2"><button id="bal" type="button">Balance the earthwork</button></div>
+<div><dl aria-live="polite"><div><dt>Cut</dt><dd id="cut"></dd></div><div><dt>Fill</dt><dd id="fil"></dd></div><div><dt id="netl">Net</dt><dd id="net"></dd></div></dl>
+<p>Example ground, not a real site. 240 m of road, 10 m wide, vertical sides, no shrink or swell. Height is exaggerated.</p></div>
+</div></div>
+</header>
+
+<main>
+<section class="band" id="projects"><div class="in"><h2>Projects</h2>
+<article class="proj"><h3>Highway 401 capacity improvement study</h3><p class="note">Carleton University capstone, September 2023 to April 2024</p>
+<div class="two"><div><p><strong>The problem.</strong> A section of Highway 401 needed more capacity. Our capstone team at Carleton University proposed four alternatives, based on the level of service each one had to reach.</p><p><strong>The result.</strong> We scored each option on cost efficiency, risk, reliability and viability. Improving Highway 7 scored highest and was the most feasible.</p></div>
+<div><p><strong>My part.</strong> I analysed level of service at interchanges from traffic volume, capacity and congestion, worked on the feasibility study, and developed the screening method and evaluation matrix we used to compare the options.</p><p><strong>Tools and methods.</strong> Traffic flow and capacity analysis, option screening, and Civil 3D as the team's design software. We presented our recommendations to reviewers.</p></div></div>
+<ul class="alts">
+<li class="on"><svg viewBox="0 0 200 120" aria-hidden="true"><path class="rd" stroke-width="22" d="M0 36H200"/><path class="ln" d="M0 36H200"/><path class="hi" stroke-width="22" d="M0 88H200"/><path class="ln" d="M0 88H200"/></svg>Highway 7 improvements<span>Selected</span></li>
+<li><svg viewBox="0 0 200 120" aria-hidden="true"><path class="rd" stroke-width="30" d="M0 50H200"/><path class="ln" d="M0 50H200"/><path class="hi" stroke-width="14" d="M44 72H156"/><path class="rd" stroke-width="12" d="M0 116Q30 74 50 72M150 72Q170 74 200 116"/></svg>Auxiliary lane<span>Between interchanges</span></li>
+<li><svg viewBox="0 0 200 120" aria-hidden="true"><path class="hi" stroke-width="26" d="M36 44Q120 46 176 130"/><path class="ln" d="M60 47Q124 58 168 118"/><path class="rd" stroke-width="30" d="M0 38H200"/><path class="ln" d="M0 38H200"/></svg>Wider ramps<span>At interchanges</span></li>
+</ul><p class="note">Three of the four alternatives. Concept sketches, not to scale.</p></article>
+
+<article class="proj"><h3>Residential site layout and survey</h3><p class="note">Carleton University, CIVE 2004 Surveying, October 2020</p>
+<div class="two"><div><p><strong>The task.</strong> An individual surveying assignment at Carleton: take a residential site from field measurements to a set of drawings.</p><p style="margin-top:12px"><strong>What I did.</strong> I ran a differential levelling survey through multiple turning points and turned the field data into a scaled site plan and vertical profile. I laid out the site in AutoCAD, including utility and grading plans.</p><p style="margin-top:12px"><strong>Tools.</strong> AutoCAD and field survey equipment.</p></div>
+<figure style="margin:0"><svg viewBox="0 0 520 330" role="img" aria-label="Sketch of a residential lot with house, driveway, contours and service lines" style="background:var(--sky)">
+<g fill="none" stroke="var(--soil)" stroke-width="2" opacity=".75"><path d="M0 40Q150 5 300 45T520 30"/><path d="M0 88Q140 50 290 92T520 74"/><path d="M0 138Q130 102 280 140T520 122"/><path d="M0 190Q140 160 290 190T520 174"/></g>
+<rect x="0" y="262" width="520" height="68" fill="#2b2f38"/><path class="ln" d="M0 296H520"/>
+<rect x="110" y="24" width="300" height="230" fill="none" stroke="var(--ink)" stroke-width="2.5" stroke-dasharray="16 6 3 6"/>
+<path d="M200 76H342V176H270V150H200Z" fill="var(--bg)" stroke="var(--ink)" stroke-width="3"/><path d="M292 176H338V262H292Z" fill="var(--rule)"/>
+<path d="M226 150V280" stroke="#0b62c4" stroke-width="4"/><path d="M250 150V308" stroke="#1b7f3b" stroke-width="4"/>
+<circle cx="110" cy="254" r="6" fill="var(--pink)"/><circle cx="410" cy="254" r="6" fill="var(--pink)"/><circle cx="110" cy="24" r="6" fill="var(--pink)"/><circle cx="410" cy="24" r="6" fill="var(--pink)"/>
+<text x="246" y="118">House</text><text x="218" y="222" text-anchor="end">Water</text><text x="256" y="246" style="font-size:13px">Sewer</text><text x="422" y="250">Survey bar</text><text x="420" y="112">Contours</text>
+</svg><figcaption class="note">Illustration of the drawing content, not the original sheet.</figcaption></figure></div></article>
+</div></section>
+
+<section class="band earth" id="skills"><div class="in"><h2>Software and technical skills</h2>
+<div class="sk">
+<div><h3>AutoCAD</h3><p>Site layout, utility and grading plans for a residential site.</p></div>
+<div><h3>Civil 3D</h3><p>Used on the Highway 401 capstone project.</p></div>
+<div><h3>Revit</h3><p>Preparing for the Autodesk Certified Professional exam in Revit for Structural Design.</p></div>
+<div><h3>SketchUp and Microsoft Office</h3><p>3D modelling, spreadsheets, reports and presentations.</p></div>
+<div><h3>Surveying</h3><p>Field survey, differential levelling, map sketches and profiles.</p></div>
+<div><h3>Sustainability in Practice</h3><p>Engineers Canada certificate, 2026.</p></div>
+<div><h3>Estimating</h3><p>Material quantities and costs.</p></div>
+<div><h3>Engineering coursework</h3><p>Soil mechanics, foundations, transportation, municipal engineering, fluid mechanics and construction materials.</p></div>
+</div></div></section>
+
+<section class="band" id="experience"><div class="in"><h2>Experience and education</h2>
+<div class="job"><p>May 2023 to present<br>Ottawa, Ontario</p><div><h3>The Home Depot</h3><p>Lot Associate, Construction Materials. Cross-trained in Tool Rental.</p><p>I advise at least 20 contractors and customers each shift on concrete, aggregates, lumber and rebar, including the right quantities, grades and cost-effective options.</p><p>In Tool Rental, I coordinate rentals and returns, complete the paperwork and explain safe tool operation.</p></div></div>
+<div class="job"><p>July to November 2026<br>Remote</p><div><h3>Freelance AI trainer</h3><p>I wrote technical prompts and reference solutions on transportation, structures and construction materials, and corrected factual errors and flawed engineering logic in AI answers.</p></div></div>
+<div class="job"><p>September 2019 to June 2024<br>Ottawa, Ontario</p><div><h3>Carleton University</h3><p>Bachelor of Engineering, Civil Engineering.</p></div></div>
+<div class="job"><p>June 2016 to August 2017<br>Abuja, Nigeria</p><div><h3>Triad Associates</h3><p>Architectural intern. I helped the design team prepare architectural drawings and details for building projects.</p></div></div>
+</div></section>
+</main>
+
+<footer class="band end" id="contact"><div class="in"><h2>Contact</h2><p>Get in touch about a project or a drawing.</p>
+<!-- When hosting on GitHub Pages, put resume.pdf beside this file and link it here: <a href="resume.pdf">Download</a> -->
+<ul><li>Email<span><a href="mailto:alaminzubairahmed@gmail.com">alaminzubairahmed@gmail.com</a></span></li><li>LinkedIn<span><a href="https://www.linkedin.com/in/al-amin-ahmed-civil/">al-amin-ahmed-civil</a></span></li><li>Resume<span>Available by email</span></li></ul>
+<small>Al-Amin Ahmed, Ottawa, Ontario</small></div></footer>
+
+</body></html>
