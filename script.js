@@ -26,3 +26,14 @@ sl.addEventListener('input',draw);
 $('bal').addEventListener('click',()=>{let s=0;for(let i=0;i<N;i++){const x=(i+.5)*L/N;s+=ground(x)-97.5-x*.01}sl.value=s/N;draw()});
 const ro=new ResizeObserver(draw);ro.observe(svg);
 draw();
+
+// Opens the resume on this page. The phone's Back button closes it too.
+const dlg=$('resume');
+document.querySelectorAll('[data-resume]').forEach(a=>a.addEventListener('click',e=>{
+  if(!dlg.showModal||e.metaKey||e.ctrlKey||e.shiftKey)return;
+  e.preventDefault();dlg.showModal();dlg.querySelector('.paper').scrollTop=0;history.pushState({resume:1},'');
+}));
+$('shut').addEventListener('click',()=>dlg.close());
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+dlg.addEventListener('close',()=>{if(history.state?.resume)history.back()});
+addEventListener('popstate',()=>{if(dlg.open)dlg.close()});
