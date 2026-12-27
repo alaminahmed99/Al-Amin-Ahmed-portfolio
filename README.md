@@ -6,4 +6,4 @@ A one-page website in plain HTML, CSS and JavaScript. No back end and no build s
 
 [Al-Amin Linkedin](https://www.linkedin.com/in/al-amin-ahmed-civil/)
 
-
+Last updated December 2026
